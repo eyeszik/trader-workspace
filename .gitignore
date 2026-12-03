@@ -1,0 +1,5 @@
+# Trader data: portfolios, orders, SEC contact. Keep local.
+/trader/
+__pycache__/
+*.pyc
+.venv/
